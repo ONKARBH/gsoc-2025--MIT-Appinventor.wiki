@@ -1,0 +1,7 @@
+I come from a rural background where access to advanced technology and programming resources was limited. In the beginning, I found learning to code quite challenging due to the lack of proper guidance and exposure. However, platforms like MIT App Inventor made it easier for me to understand programming concepts visually, without getting overwhelmed by syntax.
+
+Tools like App Inventor play a crucial role in democratizing technology. They empower first-generation learners, especially from underrepresented regions, to take their first steps into the world of programming. This ease of access and visual approach to logic-building can inspire curiosity and build confidence among beginners.
+
+My personal journey fuels my interest in introductory programming. I strongly believe that learning to code should be made simple, fun, and accessible to everyone, regardless of their background. I am passionate about creating tools, content, and extensions that help others experience the same breakthrough that I did.
+
+By contributing to App Inventor, I hope to help improve the learning experience for beginners and ensure that no one is held back due to their circumstances. This mission aligns perfectly with my vision of using technology as a bridge to quality education.
